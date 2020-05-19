@@ -1,0 +1,6 @@
+Intellipaat [Artificial Intelligence Online Course](https://intellipaat.com/artificial-intelligence-deep-learning-course-with-tensorflow/) using TensorFlow is an industry-recognized certification training program to help you master convolutional neural networks (CNN), perceptron in CNN, TensorFlow, TensorFlow code, transfer learning, graph visualization, recurrent neural networks (RNN), Deep Learning libraries, GPU in Deep Learning, Keras and TFLearn APIs, backpropagation, and hyperparameters via hands-on projects. Therefore, learn AI by enrolling in the best Artificial Intelligence course online using TensorFlow and become a successful Artificial Intelligence Engineer!
+
+**Why should you take up this Artificial Intelligence training course?**
+Today, Artificial Intelligence has conquered almost every industry. Within a year or two, nearly 80% of emerging technologies will be based on AI. Machine Learning, especially Deep Learning, which is the most important aspect of Artificial intelligence, is used from AI-powered recommender systems (Chatbots) and Search engines for online movie recommendations. Therefore, to remain relevant and gain expertise in this emerging technology, enroll in Intellipaat’s AI Course.
+
+This will help you build a solid AI career and get the best artificial intelligence engineer positions in leading organizations.
